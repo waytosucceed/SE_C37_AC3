@@ -1,0 +1,57 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Ethan is looking at numbers on a digital clock that display in a certain format.<br><img width='60%' src='./assests/images/1.png'><br> He notices that some numbers have symmetry. The smallest two-digit number with two lines of symmetry is 11. Which of the following is the largest two-digit number on a digital clock that has exactly 2 lines of symmetry?",
+    "options": [
+      "42",
+      "81",
+      "88",
+      "96"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which of the following capital letters has rotational symmetry of order 2 but no lines of symmetry?",
+    "options": [
+      "X",
+      "Z",
+      "H",
+      "O"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "A regular hexagon and a regular triangle share the same center. What is the order of rotational symmetry for the overlapping figure?<br><img width='40%' src='./assests/images/2.png'>",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which of the following is true about the scalene triangles?",
+    "options": [
+      "They have no rotational symmetry",
+      "They have a rotational symmetry of order 2",
+      "They have a rotational symmetry of order 3",
+      "They have a rotational symmetry of order 0"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "A kite-shaped figure is rotated around its center. After a full 360° rotation, how many times does it look identical to its original position?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0
+  }
+]
